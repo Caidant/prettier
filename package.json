@@ -1,0 +1,30 @@
+{
+    "name": "@caidant/prettier",
+    "version": "1.0.0",
+    "private": true,
+    "license": "Apache-2.0",
+    "description": "The Prettier configuration of Caidant",
+    "type": "module",
+    "exports": "./index.js",
+    "files": [
+        "index.js",
+        "CHANGELOG.md"
+    ],
+    "packageManager": "pnpm@11.5.2",
+    "scripts": {
+        "test": "node --test",
+        "format": "prettier --write .",
+        "lint": "prettier --check ."
+    },
+    "dependencies": {
+        "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
+        "prettier-plugin-css-order": "^2.2.0"
+    },
+    "peerDependencies": {
+        "prettier": "^3.10.0"
+    },
+    "devDependencies": {
+        "prettier": "^3.10.3"
+    },
+    "prettier": "./index.js"
+}
