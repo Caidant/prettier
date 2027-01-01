@@ -1,4 +1,4 @@
-1.0.0 (unreleased)
+1.0.0
 ======
 
 - (feature) Add the Prettier configuration of Caidant: 4 spaces, sorted imports with a group for `@caidant/*`,

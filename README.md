@@ -4,20 +4,6 @@ The Prettier configuration of Caidant.
 
 ## Installation
 
-The package is in GitHub Packages. Add to the `.npmrc` of the project:
-
-```ini
-@caidant:registry=https://npm.pkg.github.com
-```
-
-GitHub Packages asks for a GitHub token even for public packages. Create one with `read:packages` and set it once in your `~/.npmrc`:
-
-```ini
-//npm.pkg.github.com/:_authToken=YOUR_TOKEN
-```
-
-Then install it:
-
 ```bash
 pnpm add -D @caidant/prettier prettier
 ```
@@ -67,7 +53,7 @@ Declarations in CSS and SCSS files are sorted alphabetically.
 2. Push the tag: `git tag v1.0.0 && git push origin v1.0.0`
 
 The [workflow](.github/workflows/publish.yml) checks that tag, `package.json` and changelog match, tests, publishes
-to GitHub Packages and creates the GitHub release.
+to npmjs.com and creates the GitHub release.
 
 ## License
 
